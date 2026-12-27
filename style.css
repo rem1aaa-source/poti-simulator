@@ -1,0 +1,86 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #fff0dc;
+  color: #594333;
+}
+
+.app {
+  max-width: 480px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+.scene {
+  margin-top: 20px;
+  padding: 25px;
+  text-align: center;
+  background: #ffe0bd;
+  border-radius: 28px;
+}
+
+.pet {
+  font-size: 110px;
+  margin: 20px;
+}
+
+#bubble {
+  display: inline-block;
+  background: white;
+  padding: 12px 18px;
+  border-radius: 20px;
+}
+
+.stats {
+  background: white;
+  padding: 18px;
+  border-radius: 22px;
+  margin-top: 20px;
+}
+
+.stats p {
+  display: flex;
+  justify-content: space-between;
+}
+
+progress {
+  width: 100%;
+  height: 14px;
+  accent-color: #f3a45b;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+button {
+  border: 0;
+  border-radius: 18px;
+  padding: 16px 8px;
+  background: #f6b978;
+  color: #51351f;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+button:active {
+  transform: scale(.96);
+}
