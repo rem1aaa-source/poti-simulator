@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0dc">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Поти">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Поти Simulator 🐶</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Поти 🐾</h1>
+      <div>🪙 <b id="coins">12</b></div>
+    </header>
+
+    <section class="scene">
+      <div id="bubble">Привет! Я Поти 💛</div>
+      <img class="pet-photo" src="IMG_6734.jpeg" alt="Поти">
+      <h2>Поти</h2>
+    </section>
+
+    <section class="stats">
+      <p>🍗 Сытость <b id="hungerText">78%</b></p>
+      <progress id="hungerBar" value="78" max="100"></progress>
+
+      <p>💗 Радость <b id="joyText">86%</b></p>
+      <progress id="joyBar" value="86" max="100"></progress>
+
+      <p>✨ Чистота <b id="cleanText">72%</b></p>
+      <progress id="cleanBar" value="72" max="100"></progress>
+    </section>
+
+    <h2>Позаботься о Поти</h2>
+    <section class="actions">
+      <button data-action="feed">🍗 Покормить</button>
+      <button data-action="play">🎾 Играть</button>
+      <button data-action="wash">🛁 Помыть</button>
+      <button data-action="sleep">💤 Спать</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
