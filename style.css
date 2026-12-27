@@ -84,3 +84,14 @@ button {
 button:active {
   transform: scale(.96);
 }
+
+.pet-photo {
+  display: block;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 20px auto;
+  border: 6px solid white;
+  box-shadow: 0 8px 20px rgba(90, 60, 30, 0.18);
+}
