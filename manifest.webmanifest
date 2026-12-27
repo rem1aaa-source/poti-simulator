@@ -1,0 +1,13 @@
+
+{
+  "name": "Поти Simulator",
+  "short_name": "Поти",
+  "description": "Виртуальный питомец Поти",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff0dc",
+  "theme_color": "#fff0dc",
+  "lang": "ru"
+}
